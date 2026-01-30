@@ -1,0 +1,22 @@
+.city {
+    color:blue;
+    font-family: Arial,sans-serif
+}
+
+#london {
+font-size:20px;
+font-weight:bold;
+background-color:silver;
+}
+
+#paris{
+    font-size:20px;
+font-weight:bold;
+background-color:green;
+}
+
+#Tokyo{
+    font-size:20px;
+    font-weight:bold;
+background-color:red
+}

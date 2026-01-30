@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Centered Form</title>
+    <style>
+        /* center the form */
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: #f3f6fb;
+        }
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* form card */
+        .form-card {
+            width: 100%;
+            max-width: 420px;
+            background: #ffffff;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(20,30,60,0.08);
+            box-sizing: border-box;
+        }
+
+        .form-card h1 {
+            margin: 0 0 12px;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        /* layout for labels + controls */
+        .field {
+            margin-bottom: 12px;
+        }
+        label {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 6px;
+            color: #333;
+        }
+        input[type="text"],
+        input[type="password"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #d7dde6;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+            background: #fff;
+        }
+        textarea { resize: vertical; min-height: 90px; }
+
+        .actions {
+            margin-top: 14px;
+            text-align: center;
+        }
+        button[type="submit"] {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            width: 100%;
+        }
+        button[type="submit"]:hover { background: #1e4ed8; }
+    </style>
+</head>
+<body>
+    <form class="form-card" action="#" method="post">
+        <h1>Register</h1>
+
+        <div class="field">
+            <label for="first-name">First name</label>
+            <input type="text" id="first-name" name="first-name" required />
+        </div>
+
+        <div class="field">
+            <label for="last-name">Last name</label>
+            <input type="text" id="last-name" name="last-name" required />
+        </div>
+
+        <div class="field">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="0" max="120" />
+        </div>
+
+        <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" />
+        </div>
+
+        <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" />
+        </div>
+
+        <div class="field">
+            <label for="confirm-password">Retype password</label>
+            <input type="password" id="confirm-password" name="confirm-password" />
+        </div>
+
+        <div class="field">
+            <label for="ethnicity">Ethnicity</label>
+            <select id="ethnicity" name="ethnicity">
+                <option value="">-- select --</option>
+                <option value="African">African</option>
+                <option value="Asian">Asian</option>
+                <option value="American">American</option>
+                <option value="Hispanic">Hispanic</option>
+            </select>
+        </div>
+
+        <div class="actions">
+            <button type="submit">Submit</button>
+        </div>
+        
+    </form>
+</body>
+</html>

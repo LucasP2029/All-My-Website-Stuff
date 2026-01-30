@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Video Games Card</title>
+    <style>
+        :root{
+            --clr-accent:#ef4444;
+            --clr-light:#ffffff;
+        }
+        html,body{height:100%;}
+        body{
+            margin:0;
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:space-evenly; /* spread cards evenly across the page */
+            flex-wrap:wrap; /* allow wrapping on smaller screens */
+            gap:1rem;
+            background:#ffffff;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            padding:1rem;
+            box-sizing:border-box;
+        }
+
+        /* Card (rectangle) */
+        .card{
+            width:360px;
+            height:180px;
+            background:#0088ff;
+            color:var(--clr-light);
+            padding:1rem;
+            border:8px solid var(--clr-accent);
+            border-radius:12px;
+            box-sizing:border-box;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            gap:0.35rem;
+            box-shadow:0 6px 18px rgba(0,0,0,0.12);
+        }
+
+        .card h1{font-size:1.1rem;margin:0;}
+        .card p{margin:0;font-size:0.95rem;line-height:1.2;}
+        .card a{
+            color:var(--clr-light);
+            text-decoration:underline;
+            font-weight:600;
+            margin-top:0.25rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Video Games</h1>
+        <p>I like playing video games with my friends.</p>
+        <a href="https://www.circana.com/post/top-10-video-games" target="_blank" rel="noopener">Most Played Videogames Of 2025</a>
+    </div>
+
+    <div class="card">
+        <h1>Food</h1>
+        <p>I like playing video games with my friends.</p>
+        <a href="https://www.mklibrary.com/what-students-eat-the-most-popular-food-among-students-in-the-usa/" target="_blank" rel="noopener">Most Popular Foods That Students Eat At Lunch</a>
+    </div>
+
+    <div class="card">
+        <h1>Sports</h1>
+        <p>My favorite Sports team is the Chicago Whitesox.</p>
+        <a href="https://www.mlb.com/whitesox" target="_blank" rel="noopener">My Favorite Sports team</a>
+    </div>
+</body>
+</html>
+

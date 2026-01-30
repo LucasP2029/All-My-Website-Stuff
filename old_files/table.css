@@ -1,0 +1,17 @@
+table, th, td {
+    border:1px solid black;
+    
+}
+table {
+    background-color: grey;
+    border-radius: 10px;
+    margin: 20px auto;
+    }
+/* center page content */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}

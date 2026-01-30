@@ -1,0 +1,46 @@
+*{
+    padding:0;
+    margin:0;
+    font-size:40px;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    display: inline-block; /* two boxes side by side */
+    margin: 300px;
+    vertical-align: top;
+}
+
+
+
+
+.box-one{
+     position: relative;
+     width: 200px;
+     height: 200px;
+     background-color: blue;
+     border: 60px solid green;
+     display: inline-block;
+     margin: 300px;
+     vertical-align: top;
+}
+
+
+
+
+.box-two{
+     position: relative;
+     width: 200px;
+     height: 200px;
+     background-color: red;
+     border: 60px solid black;
+     display: inline-block;
+     margin: 300px;
+     vertical-align: top;
+     
+}
+
+
+     

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Document</title>
+    <style>
+        body {
+            background-image: url("https://www.sportico.com/wp-content/uploads/2025/02/GettyImages-2198069399-e1739209492837.jpg?w=1280&h=721&crop=1");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column; /* stack headline above table */
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 1rem;
+        }
+
+        /* headline above the table */
+        .headline {
+            color: #fff;
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.7); /* improves readability */
+            max-width: 800px;
+        }
+
+        table {
+            background-color: rgba(255,255,255,0.9);
+            border-collapse: collapse;
+            width: 70%;
+            max-width: 800px;
+            margin: 2rem;
+            table-layout: fixed; /* keeps columns aligned */
+        }
+
+        th, td {
+            padding: 8px 12px;
+            text-align: left;
+            border-bottom: 1px solid #ccc;
+            vertical-align: middle;
+            overflow-wrap: anywhere;
+        }
+
+        /* Set column widths so the third column (links) stays aligned */
+        th:nth-child(1), td:nth-child(1) { width: 25%; }
+        th:nth-child(2), td:nth-child(2) { width: 50%; }
+        th:nth-child(3), td:nth-child(3) { width: 25%; }
+
+        a {
+            display: inline-block;
+            white-space: nowrap; /* keep the link text on one line if possible */
+        }
+    </style>
+</head>
+<body>
+    <div class="headline">
+        <div style="background: rgba(0,0,0,0.6); color: #fff; padding: 0.6rem 1rem; border-radius: 8px; display: inline-block; box-shadow: 0 4px 12px rgba(0,0,0,0.4); max-width:100%;">
+            Kendrick Lamar: Biography, Rapper, 2025 Super Bowl Performer — Kendrick Lamar is a highly acclaimed American rapper from Compton, California, celebrated for his intricate lyricism, storytelling, and socially conscious themes addressing African-American culture, politics, and life.
+        </div>
+    </div>
+    <style>
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.95);
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            z-index: 9999;
+            font-size: 2.25rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+        }
+
+        /* push page content below the fixed header so it isn't covered */
+        body {
+            padding-top: 4.25rem; /* adjust if you change header padding/font-size */
+        }
+
+        @media (max-width: 600px) {
+            .site-header { font-size: 1.25rem; padding: 0.6rem; }
+            body { padding-top: 2.2rem; }
+        }
+    </style>
+
+    <header class="site-header">Kendrick Lamar</header>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Month</th>
+                <th>Song</th>
+                <th>Listen To</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>May 2024</td>
+                <td>They Not Like Us</td>
+                <td><a href="https://music.apple.com/us/album/not-like-us-single/1744776162" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a></td>
+            </tr>
+            <tr>
+                <td>March 2017</td>
+                <td>Humble</td>
+                <td><a href="https://music.apple.com/mm/song/humble/1440881684" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a></td>
+            </tr>
+            <tr>
+                <td>May 2024</td>
+                <td>Like That</td>
+                <td><a href="https://music.apple.com/us/song/like-that/1737150439" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a></td>
+            </tr>
+            <tr>
+                <td>October 2012</td>
+                <td>Money Trees</td>
+                <td><a href="https://music.apple.com/us/song/money-trees-feat-jay-rock/1440818969" target="_blank" rel="noopener noreferrer">Listen on Apple Music</a></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
